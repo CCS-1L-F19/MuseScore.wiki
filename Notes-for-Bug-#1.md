@@ -8,7 +8,11 @@ There is a process thread, a gui thread, and a real-time thread (I'm thinking th
 
 There's a function called heartbeatTimeout that looks promising. A heartbeak in computer science is a signal that a device or process is functioning normally. Maybe the GUI thread is supposed to be emitting a heartbeat, but doesn't, and QT calls this function regularly as a result. Could be a hacky way of having the process thread interact with the gui thread.
 
-Seq has two iterators, playPos and guiPos, which are called in the real-time and gui threads respectively. 
+Seq has two iterators, playPos and guiPos, which are called in the real-time and gui threads respectively.
 
-Current questions:
+TempoMap inherits from std::map<int, TEvent>. I think the keys are ticks and the events are tempo change events.
+
+Answered questions:
 What is a utick vs tick?
+utick means unrolled tick (like after taking repeates and stuff into account).
+Same for utime.
