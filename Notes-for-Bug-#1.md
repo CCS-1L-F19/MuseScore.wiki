@@ -10,6 +10,8 @@ There's a function called heartbeatTimeout that looks promising. A heartbeak in 
 
 Seq has two iterators, playPos and guiPos, which are called in the real-time and gui threads respectively.
 
+Seq::process is called by a PortAudio callback. Maybe this is the magic function?
+
 TempoMap inherits from std::map<int, TEvent>. I think the keys are ticks and the events are tempo change events.
 
 ### Answered questions:
