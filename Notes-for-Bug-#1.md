@@ -13,6 +13,6 @@ Seq has two iterators, playPos and guiPos, which are called in the real-time and
 TempoMap inherits from std::map<int, TEvent>. I think the keys are ticks and the events are tempo change events.
 
 Answered questions:
-What is a utick vs tick? \\
-utick means unrolled tick (like after taking repeats and stuff into account).
+What is a utick vs tick? \n
+utick means unrolled tick (like after taking repeats and stuff into account). \n
 Same for utime.
