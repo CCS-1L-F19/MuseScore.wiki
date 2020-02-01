@@ -18,6 +18,8 @@ TempoMap inherits from std::map<int, TEvent>. I think the keys are ticks and the
 
 Seems like a lot of Seq is done with events in EventMap events. **Try to figure out how this thing works**.
 
+MidiRenderer::renderChunk calls score->createPlayEvents. **LEAD?**
+
 ### Answered questions:
 **What is a utick vs tick?**
 
