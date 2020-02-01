@@ -1,6 +1,6 @@
 Looking for where code that moves cursor while in play mode.
 
-The only line of code that seems to do anything cursor related when a "play" event is recieved is seq->start() in ScoreView::changeState.
+The only line of code that seems to do anything audio/cursor related when a "play" event is recieved is seq->start() in ScoreView::changeState.
 
 MuseScore::setPos is probably called where play loop is.
 
