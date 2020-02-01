@@ -21,3 +21,8 @@ Ok nope the gui thread is just the main thread.
 **What is a utick vs tick?**
 
 utick means unrolled tick (like after taking repeats and stuff into account). Same for utime.
+
+**What is the gui thread?**
+
+The main thread. It is what is started by qapp->exex()
+
