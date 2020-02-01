@@ -16,8 +16,7 @@ Seq::process is called by a PortAudio callback. Maybe this is the magic function
 
 TempoMap inherits from std::map<int, TEvent>. I think the keys are ticks and the events are tempo change events.
 
-There is a toGui signal in Seq. Maybe you can use this to find the gui thread?
-Ok nope the gui thread is just the main thread.
+Seems like a lot of Seq is done with events in EventMap events. **Try to figure out how this thing works**.
 
 ### Answered questions:
 **What is a utick vs tick?**
