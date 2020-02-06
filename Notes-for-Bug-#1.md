@@ -6,7 +6,7 @@ MuseScore::setPos is probably called where play loop is.
 
 There is a process thread, a gui thread, and a real-time thread (I'm thinking this is what I need to find).
 
-There are two timers in Seq: heartbeatTimer and noteTimer. heartbeatTimer is almost certainly connected to heartbeatTimeout.
+There are two timers in Seq: heartbeatTimer and noteTimer. heartBeatTimer is connected to heartBeatTimeout and that function emits the heartBeat signal.
 
 Seq has two iterators, playPos and guiPos, which are called in the real-time and gui threads respectively.
 
