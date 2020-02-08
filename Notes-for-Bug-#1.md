@@ -6,7 +6,7 @@ MuseScore::setPos is probably called where play loop is.
 
 There is a process thread, a gui thread, and a real-time thread (I'm thinking this is what I need to find).
 
-There are two timers in Seq: heartbeatTimer and noteTimer. heartBeatTimer is connected to heartBeatTimeout and that function emits the heartBeat signal.
+There are two timers in Seq: heartbeatTimer and noteTimer. heartBeatTimer is connected to heartBeatTimeout and that function emits the heartBeat signal. I got rid of heartBeatTimeout and the GUI didn't update but the audio was still bugged. *Somewhere in heartBeatTimeout the pos is being read and is causing the bug*.
 
 Seq has two iterators, playPos and guiPos, which are called in the real-time and gui threads respectively.
 
