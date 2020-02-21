@@ -10,3 +10,5 @@ Also probably relevant: `class Text`, defined in text.cpp. Uses `QXmlStreamReade
 ^^ all of that is storage of text after it has been edited and the user pressed `esc`. Now I need to find how it's displayed in the editor (and also how it's drawn after it's been edited).
 
 Maybe use UI to find what code is used for user editing? Text inspector used to change text properties?
+
+`mscore/inspector/inspector_stafftext`
