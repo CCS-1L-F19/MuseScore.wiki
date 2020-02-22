@@ -28,3 +28,5 @@ Nah, `TextBase::genText()` is where you're gonna want to put your code. Looks li
 `TextBase::genText()` uses `XmlWriter::xmlString(f.text)` to make its text. The string it returns is probably where you'll want to put text wrapping. Actually it may make more sense naming and scope-wise to put that code in `genText()`. Just do it after the whole XML string has been generated.
 
 Functions I'll add: `TextBase::wordWrap`, and a helper function that identifies a formatted character's width. Put it in `XmlReader`.
+
+Test changes aren't working as expected. Try to understand more about `textEdit`.
