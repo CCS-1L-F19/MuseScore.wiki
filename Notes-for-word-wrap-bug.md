@@ -17,4 +17,6 @@ redrawing UI is done in `MuseScore::endCmd`
 
 `TextBlock::insert` is indirectly called by `TextBase::edit`
 
+`TextBase` has an array of `TextBlocks`, each of which is a row in `TextBase`. Each `TextBase` has an array of `TextFragment`s.
+
 Figure out relationship betweeen `TextBase` and `TBox`. I think `TBox` is the permanent thing on the staff, while `TextBase` is the temporary thing that's used to edit the contents of `TBox`
