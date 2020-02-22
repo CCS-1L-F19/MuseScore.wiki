@@ -14,3 +14,5 @@ Maybe use UI to find what code is used for user editing? Text inspector used to 
 `mscore/inspector/inspector_stafftext`
 
 redrawing UI is done in `MuseScore::endCmd`
+
+`TextBlock::insert` is indirectly called by TextBase::edit
