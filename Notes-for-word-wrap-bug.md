@@ -19,4 +19,4 @@ redrawing UI is done in `MuseScore::endCmd`
 
 `TextBase` has an array of `TextBlocks`, each of which is a row in `TextBase`. Each `TextBase` has an array of `TextFragment`s.
 
-Figure out relationship betweeen `TextBase` and `TBox`. I think `TBox` is the permanent thing on the staff, while `TextBase` is the temporary thing that's used to edit the contents of `TBox`
+`TBox` has a member `Text*` that is initialized to a `new Text` and never modified. So basically the text is just a normal member.
