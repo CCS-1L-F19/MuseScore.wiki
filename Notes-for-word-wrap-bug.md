@@ -22,3 +22,5 @@ redrawing UI is done in `MuseScore::endCmd`
 `TBox` has a member `Text*` that is initialized to a `new Text` and never modified. So basically the text is just a normal member.
 
 `TextBase::drawEditMode` draws some stuff. Maybe look for other draw functions?
+
+Nah, `TextBase::genText()` is where you're gonna want to put your code. Looks like `genText` reads `TextBase`'s TextBlocks and uses that to generate xml, which is the temporary, more easily readable version of the text. You can put your word wraps in there.
