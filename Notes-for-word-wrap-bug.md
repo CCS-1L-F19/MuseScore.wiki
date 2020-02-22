@@ -20,3 +20,5 @@ redrawing UI is done in `MuseScore::endCmd`
 `TextBase` has an array of `TextBlocks`, each of which is a row in `TextBase`. Each `TextBase` has an array of `TextFragment`s.
 
 `TBox` has a member `Text*` that is initialized to a `new Text` and never modified. So basically the text is just a normal member.
+
+`TextBase::drawEditMode` draws some stuff. Maybe look for other draw functions?
