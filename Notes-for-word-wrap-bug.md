@@ -16,3 +16,5 @@ Maybe use UI to find what code is used for user editing? Text inspector used to 
 redrawing UI is done in `MuseScore::endCmd`
 
 `TextBlock::insert` is indirectly called by `TextBase::edit`
+
+Figure out relationship betweeen `TextBase` and `TBox`. I think `TBox` is the permanent thing on the staff, while `TextBase` is the temporary thing that's used to edit the contents of `TBox`
