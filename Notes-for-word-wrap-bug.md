@@ -24,3 +24,5 @@ redrawing UI is done in `MuseScore::endCmd`
 `TextBase::drawEditMode` draws some stuff. Maybe look for other draw functions?
 
 Nah, `TextBase::genText()` is where you're gonna want to put your code. Looks like `genText` reads `TextBase`'s TextBlocks and uses that to generate xml, which is the temporary, more easily readable version of the text. You can put your word wraps in there.
+
+`TextBase::genText()` uses `XmlWriter::xmlString(f.text)` to make its text. The string it returns is probably where you'll want to put text wrapping. Actually it may make more sense naming and scope-wise to put that code in `genText()`. Just do it after the whole XML string has been generated.
