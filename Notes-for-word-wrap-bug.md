@@ -12,3 +12,5 @@ Also probably relevant: `class Text`, defined in text.cpp. Uses `QXmlStreamReade
 Maybe use UI to find what code is used for user editing? Text inspector used to change text properties?
 
 `mscore/inspector/inspector_stafftext`
+
+redrawing UI is done in `MuseScore::endCmd`
