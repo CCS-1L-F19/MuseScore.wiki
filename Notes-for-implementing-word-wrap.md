@@ -32,3 +32,5 @@ Functions I'll add: `TextBase::wordWrap`, and a helper function that identifies 
 Test changes aren't working as expected. Try to understand more about `textEdit`.
 
 So uh character insertion is actually done in score's `undo` function in `textEdit.cpp::400`. It calls `redo` internally.
+
+`TextBase::editInsertText` calls `cursor->curLine().insert(cursor, s)`, pretty sure this is where stuff happens.
