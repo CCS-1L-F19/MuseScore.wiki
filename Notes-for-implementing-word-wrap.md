@@ -34,3 +34,5 @@ Test changes aren't working as expected. Try to understand more about `textEdit`
 So uh character insertion is actually done in score's `undo` function in `textEdit.cpp::400`. It calls `redo` internally.
 
 `TextBase::editInsertText` calls `cursor->curLine().insert(cursor, s)`, pretty sure this is where stuff happens.
+
+`TextBase::endCmd` uses `genText` to set the value of genText's associated TextBase. So now I need two functions that do something similar to genText. I'll need an actualText() function that returns the text the user has inputted, and a wrappedText() function that returns the wrapped version of actualText().
