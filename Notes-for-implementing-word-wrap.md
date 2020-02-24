@@ -30,3 +30,5 @@ Nah, `TextBase::genText()` is where you're gonna want to put your code. Looks li
 Functions I'll add: `TextBase::wordWrap`, and a helper function that identifies a formatted character's width. Put it in `XmlReader`.
 
 Test changes aren't working as expected. Try to understand more about `textEdit`.
+
+So uh character insertion is actually done in score's `undo` function in `textEdit.cpp::400`. When I comment it out new characters don't appear. Who would have thought.
