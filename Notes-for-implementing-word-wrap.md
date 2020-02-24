@@ -31,4 +31,4 @@ Functions I'll add: `TextBase::wordWrap`, and a helper function that identifies 
 
 Test changes aren't working as expected. Try to understand more about `textEdit`.
 
-So uh character insertion is actually done in score's `undo` function in `textEdit.cpp::400`. When I comment it out new characters don't appear. Who would have thought.
+So uh character insertion is actually done in score's `undo` function in `textEdit.cpp::400`. It calls `redo` internally.
