@@ -40,3 +40,5 @@ So uh character insertion is actually done in score's `undo` function in `textEd
 `TextBase::endCmd` uses `genText` to set the value of genText's associated TextBase. So now I need two functions that do something similar to genText. I'll need an actualText() function that returns the text the user has inputted, and a wrappedText() function that returns the wrapped version of actualText(). I'll also need to find out where to replace genText with wrappedText.
 
 There is a loop at the end of `TextBase::draw` that uses `TextBlock`s to draw the `TextBase`. Add a method to `TextBase` that returns a text-wrapped `TextBase` that loop() can iterate through?
+
+Use `Ms::SPATIUM20` to convert from pixels to spatium.
