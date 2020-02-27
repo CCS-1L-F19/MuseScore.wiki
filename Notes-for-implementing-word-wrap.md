@@ -42,3 +42,5 @@ So uh character insertion is actually done in score's `undo` function in `textEd
 There is a loop at the end of `TextBase::draw` that uses `TextBlock`s to draw the `TextBase`. Add a method to `TextBase` that returns a text-wrapped `TextBase` that loop() can iterate through?
 
 Use `Ms::SPATIUM20` to convert from pixels to spatium.
+
+Use `QFontMetrics` to measure character widths.
