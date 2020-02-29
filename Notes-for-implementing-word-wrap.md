@@ -44,3 +44,5 @@ There is a loop at the end of `TextBase::draw` that uses `TextBlock`s to draw th
 Use `Ms::SPATIUM20` to convert from pixels to spatium.
 
 Use `QFontMetrics` to measure character widths.
+
+Done with implementing word wrapped `TBox`es. Now I need to get `drawEditMode` and probably text insertion to play nice with wrapped text.
