@@ -48,3 +48,5 @@ Use `QFontMetrics` to measure character widths.
 Done with implementing word wrapped `TBox`es. Now I need to get `drawEditMode` and probably text insertion to play nice with wrapped text.
 
 In `drawEditMode`, need to translate `ted` using `this` to `ted` using `wrapped`, including the associated `TextCursor`.
+
+In `TextBase::insert`, will need to figure out input.
