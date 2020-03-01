@@ -50,3 +50,4 @@ Done with implementing word wrapped `TBox`es. Now I need to get `drawEditMode` a
 In `drawEditMode`, need to translate `ted` using `this` to `ted` using `wrapped`, including the associated `TextCursor`.
 
 In `TextBase::insert`, will need to figure out input.
+Text wrap only works once per line. FIX THIS!
