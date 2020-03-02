@@ -53,4 +53,6 @@ In `TextBase::insert`, will need to figure out input.
 
 ## Bugs:
 
-If a single original line is over two wrapped lines long, the second line will not wrap.
+Sometimes `Q_ASSERT` on `textedit.cpp::110` fails.
+
+Sometimes characters hang over the edge of a text box.
