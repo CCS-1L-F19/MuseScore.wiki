@@ -53,6 +53,6 @@ In `TextBase::insert`, will need to figure out input.
 
 ## Bugs:
 
-Sometimes `Q_ASSERT` on `textedit.cpp::110` fails.
+`Q_ASSERT` on `textedit.cpp::110` fails when you exit edit mode in an empty text box without editing anything.
 
 Sometimes characters hang over the edge of a text box.
