@@ -54,5 +54,3 @@ In `TextBase::insert`, will need to figure out input.
 ## Bugs:
 
 If a single original line is over two wrapped lines long, the second line will not wrap.
-
-Program doesn't understand user line breaks. If you type in a half line then a newline and then a whole line, that whole line will wrap halfway across the page.
