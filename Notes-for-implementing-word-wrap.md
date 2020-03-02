@@ -53,8 +53,6 @@ In `TextBase::insert`, will need to figure out input.
 
 ## Bugs:
 
-`Q_ASSERT` on `textedit.cpp::110` fails when you exit edit mode in an empty text box without editing anything.
-
 Sometimes characters hang over the edge of a text box.
 
 TBox has zero height when user inputs just a space. (this has been around for a while)
