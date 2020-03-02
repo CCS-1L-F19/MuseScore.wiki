@@ -56,3 +56,5 @@ In `TextBase::insert`, will need to figure out input.
 Sometimes characters hang over the edge of a text box.
 
 TBox has zero height when user inputs just a space. (this has been around for a while)
+
+up/down arrow keys for text navigation don't work. Will need to translate input from original to wrapped in `insertText`
