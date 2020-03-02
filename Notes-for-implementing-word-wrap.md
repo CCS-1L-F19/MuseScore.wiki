@@ -53,7 +53,7 @@ In `TextBase::insert`, will need to figure out input.
 
 ## Bugs:
 
-Sometimes characters hang over the edge of a text box.
+Sometimes characters hang over the edge of a text box. Happens only on the second line of wrapped text. 
 
 TBox has zero height when user inputs just a space. (this has been around for a while)
 
