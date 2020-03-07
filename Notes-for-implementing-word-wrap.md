@@ -51,6 +51,8 @@ In `drawEditMode`, need to translate `ted` using `this` to `ted` using `wrapped`
 
 In `TextBase::insert`, will need to figure out input.
 
+Now last every cursor position is getting translated right except the very last pos, which is going to the first pos.
+
 ## Bugs:
 
 Sometimes characters hang over the edge of a text box. Happens only on the second line of wrapped text. 
