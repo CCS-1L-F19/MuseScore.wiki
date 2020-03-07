@@ -51,7 +51,7 @@ In `drawEditMode`, need to translate `ted` using `this` to `ted` using `wrapped`
 
 In `TextBase::insert`, will need to figure out input.
 
-Now last every cursor position is getting translated right except the very last character of the row, and when it's at the first character of the next (non-existent) row. Both are getting mapped to the new pos.
+Now last every cursor position is getting translated right except the very last character of the row, and when it's at the first character of the next (non-existent) row. Both are getting mapped to the first pos.
 
 ## Bugs:
 
