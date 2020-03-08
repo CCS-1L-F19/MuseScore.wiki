@@ -57,7 +57,7 @@ Now last every cursor position is getting translated right except the very last 
 
 ## Bugs:
 
-Sometimes characters hang over the edge of a text box. Happens only on the second line of wrapped text. 
+Cannot use mouse to select text.
 
 TBox has zero height when user inputs just a space. (this has been around for a while)
 
