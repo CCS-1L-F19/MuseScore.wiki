@@ -59,6 +59,8 @@ Now last every cursor position is getting translated right except the very last 
 
 Spaces sometimes appear at the start of a line when doing automatic word wrap
 
+Undo stack?
+
 Cannot use mouse to select text.
 
 TBox has zero height when user inputs just a space. (this has been around for a while)
