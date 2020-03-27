@@ -57,7 +57,7 @@ Now last every cursor position is getting translated right except the very last 
 
 ## Bugs:
 
-Crashes on large Lorem Ipsum
+Crashes on copy pasted line breaks. This is because copy pasted line breaks are somehow added after the fact...?
 
 Cannot use mouse to select text.
 
