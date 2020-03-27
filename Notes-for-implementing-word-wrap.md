@@ -57,9 +57,7 @@ Now last every cursor position is getting translated right except the very last 
 
 ## Bugs:
 
-Spaces sometimes appear at the start of a line when doing automatic word wrap
-
-Undo stack?
+Crashes on large Lorem Ipsum
 
 Cannot use mouse to select text.
 
